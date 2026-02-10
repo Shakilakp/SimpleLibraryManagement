@@ -1,0 +1,88 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36717.8
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LibraryManagement.Api", "LibraryManagement.Api.csproj", "{672DA868-447D-4DF7-BF8D-3E39F82A74E2}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Api", "Api", "{1FF3E831-2B49-4F8A-82B7-69997BF10430}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Core", "Core", "{44FCA4FD-D191-4579-87D0-35E1E1212C02}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Infrastructure", "Infrastructure", "{1271EA1E-952B-456E-A886-996B9A217E1E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LibraryManagement.QueryHandler", "..\LibraryManagement.QueryHandler\LibraryManagement.QueryHandler.csproj", "{13BE33EA-65C5-45FF-A092-92D2495E560F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LibraryManagement.Domain", "..\LibraryManagement.Domain\LibraryManagement.Domain.csproj", "{DEAA4DC7-84C4-4908-85C6-2F50BE1A3871}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LibraryManagement.PersistenceContract", "..\LibraryManagement.PersistenceContract\LibraryManagement.PersistenceContract.csproj", "{9B4B9059-9B53-4D92-8952-E74B1511C03F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LibraryManagement.SharedData", "..\LibraryManagement.SharedData\LibraryManagement.SharedData.csproj", "{EE2F409C-7047-443A-BBE3-3C8324778E3D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LibraryManagement.Persistence", "..\LibraryManagement.Persistence\LibraryManagement.Persistence.csproj", "{B6620590-6696-4454-B6D4-48EB2372646C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LibraryManagement.DataTransferObject", "..\LibraryManagement.DataTransferObject\LibraryManagement.DataTransferObject.csproj", "{DA0A9203-29E1-420D-BA79-D1CB93A6CE5E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LibraryManagement.CommandHandler", "..\LibraryManagement.CommandHandler\LibraryManagement.CommandHandler.csproj", "{3F43EB2F-8523-45E1-AF2F-33FAF05F750E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{672DA868-447D-4DF7-BF8D-3E39F82A74E2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{672DA868-447D-4DF7-BF8D-3E39F82A74E2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{672DA868-447D-4DF7-BF8D-3E39F82A74E2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{672DA868-447D-4DF7-BF8D-3E39F82A74E2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{13BE33EA-65C5-45FF-A092-92D2495E560F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{13BE33EA-65C5-45FF-A092-92D2495E560F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{13BE33EA-65C5-45FF-A092-92D2495E560F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{13BE33EA-65C5-45FF-A092-92D2495E560F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DEAA4DC7-84C4-4908-85C6-2F50BE1A3871}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DEAA4DC7-84C4-4908-85C6-2F50BE1A3871}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DEAA4DC7-84C4-4908-85C6-2F50BE1A3871}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DEAA4DC7-84C4-4908-85C6-2F50BE1A3871}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9B4B9059-9B53-4D92-8952-E74B1511C03F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9B4B9059-9B53-4D92-8952-E74B1511C03F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9B4B9059-9B53-4D92-8952-E74B1511C03F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9B4B9059-9B53-4D92-8952-E74B1511C03F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EE2F409C-7047-443A-BBE3-3C8324778E3D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EE2F409C-7047-443A-BBE3-3C8324778E3D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EE2F409C-7047-443A-BBE3-3C8324778E3D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EE2F409C-7047-443A-BBE3-3C8324778E3D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B6620590-6696-4454-B6D4-48EB2372646C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B6620590-6696-4454-B6D4-48EB2372646C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B6620590-6696-4454-B6D4-48EB2372646C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B6620590-6696-4454-B6D4-48EB2372646C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DA0A9203-29E1-420D-BA79-D1CB93A6CE5E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DA0A9203-29E1-420D-BA79-D1CB93A6CE5E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DA0A9203-29E1-420D-BA79-D1CB93A6CE5E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DA0A9203-29E1-420D-BA79-D1CB93A6CE5E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3F43EB2F-8523-45E1-AF2F-33FAF05F750E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3F43EB2F-8523-45E1-AF2F-33FAF05F750E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3F43EB2F-8523-45E1-AF2F-33FAF05F750E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3F43EB2F-8523-45E1-AF2F-33FAF05F750E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{672DA868-447D-4DF7-BF8D-3E39F82A74E2} = {1FF3E831-2B49-4F8A-82B7-69997BF10430}
+		{1FF3E831-2B49-4F8A-82B7-69997BF10430} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{44FCA4FD-D191-4579-87D0-35E1E1212C02} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{1271EA1E-952B-456E-A886-996B9A217E1E} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{13BE33EA-65C5-45FF-A092-92D2495E560F} = {44FCA4FD-D191-4579-87D0-35E1E1212C02}
+		{DEAA4DC7-84C4-4908-85C6-2F50BE1A3871} = {44FCA4FD-D191-4579-87D0-35E1E1212C02}
+		{9B4B9059-9B53-4D92-8952-E74B1511C03F} = {44FCA4FD-D191-4579-87D0-35E1E1212C02}
+		{EE2F409C-7047-443A-BBE3-3C8324778E3D} = {44FCA4FD-D191-4579-87D0-35E1E1212C02}
+		{B6620590-6696-4454-B6D4-48EB2372646C} = {1271EA1E-952B-456E-A886-996B9A217E1E}
+		{DA0A9203-29E1-420D-BA79-D1CB93A6CE5E} = {44FCA4FD-D191-4579-87D0-35E1E1212C02}
+		{3F43EB2F-8523-45E1-AF2F-33FAF05F750E} = {44FCA4FD-D191-4579-87D0-35E1E1212C02}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DBD058E0-D89F-421B-84B2-ACF1061CCDE6}
+	EndGlobalSection
+EndGlobal
